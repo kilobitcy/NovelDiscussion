@@ -16,3 +16,5 @@
 
 ## 设计文档
 - `docs/superpowers/specs/2026-04-07-novel-multi-agent-discussion-design.md`
+
+# github repo url：git@github.com:kilobitcy/NovelDiscussion.git

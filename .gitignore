@@ -11,3 +11,7 @@ Thumbs.db
 
 # Claude Code
 .claude/
+
+# 讨论输出（由独立 repo 管理）
+docs/novel-discussion/*
+!docs/novel-discussion/.gitkeep
